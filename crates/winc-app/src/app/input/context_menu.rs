@@ -963,6 +963,7 @@ impl MenuCommand {
             MenuCommand::FindInFolder => Action::FindInFolder,
             MenuCommand::CopyPath => Action::CopyPath,
             MenuCommand::CopyRelativePath => Action::CopyRelativePath,
+            MenuCommand::CopyAsPrompt => Action::CopyAsPrompt,
             MenuCommand::CopyReference => Action::CopyReference,
             MenuCommand::Rename => Action::RenameFile,
             MenuCommand::Delete => Action::DeleteFile,

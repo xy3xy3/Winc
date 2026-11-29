@@ -88,6 +88,7 @@ pub const ACTIONS: &[Action] = {
         CopyPath,
         CopyRelativePath,
         CopyFileName,
+        CopyAsPrompt,
         CopyReference,
         CopyAbsoluteReference,
         RevealInFinder,
